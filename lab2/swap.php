@@ -5,6 +5,14 @@ $swap = function(&$x, &$y) {
     $y = $temp;
 };
 
+function map(array $arr, callable $callback): array {
+    $result = [];
+    foreach ($arr as $item) {
+        $result[] = $callback($item);
+    }
+    return $result;
+}
+
 $a = 5;
 $b = 8;
 ?>
@@ -24,6 +32,10 @@ $b = 8;
 	echo "После вызова: a = $a, b = $b<br>";
 	echo 'Проверка 5 === $b: ' . var_export(5 === $b, true) . '<br>';
 	echo 'Проверка 8 === $a: ' . var_export(8 === $a, true) . '<br>';
+
+	$numbers = [1, 2, 3, 4, 5];
+	$squared = map($numbers, fn($n) => $n ** 2);
+	echo "Квадраты: " . implode(', ', $squared) . "<br>";
 	?>
 </body>
 </html>
