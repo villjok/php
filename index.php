@@ -68,7 +68,7 @@
         <li><a href="lab4/index.php">1. Макет сайта с GET-навигацией (index.php)</a></li>
         <li><a href="lab4/index.php?id=table">2. Таблица умножения через POST (index.php?id=table)</a></li>
         <li><a href="lab4/index.php?id=calc">3. Он-лайн калькулятор (index.php?id=calc)</a></li>
-        <li><a href="lab4/calculator.php">4. Скрипт calculator.php</a></li>
+        <li><a href="lab4/calc.php">4. Скрипт calculator.php</a></li>
     </ul>
 </body>
 </html>
