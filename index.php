@@ -63,7 +63,7 @@
         <li><a href="lab3/functions.php">5. Функции модулей (functions.php)</a></li>
     <ul>
 
-         <h2>Лабораторная работа №4 (GET/POST и калькулятор)</h2>
+     <h2>Лабораторная работа №4 (GET/POST и калькулятор)</h2>
     <ul>
         <li><a href="lab4/index.php">1. Макет сайта с GET-навигацией (index.php)</a></li>
         <li><a href="lab4/index.php?id=table">2. Таблица умножения через POST (index.php?id=table)</a></li>
