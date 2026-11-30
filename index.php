@@ -63,10 +63,17 @@
         <li><a href="lab3/functions.php">5. Функции модулей (functions.php)</a></li>
     </ul>
 
-     <h2>Лабораторная работа №4 (Обработка форм)</h2>
+    <h2>Лабораторная работа №4 (Обработка форм)</h2>
     <ul>
         <li><a href="lab4/index.php">1. Сайт с GET-запросами (index.php)</a></li>
         <li><a href="lab4/calculator.php">2. Онлайн-калькулятор (calculator.php)</a></li>
+    </ul>
+
+    <h2>Лабораторная работа №5 (Работа с файлами)</h2>
+    <ul>
+        <li><a href="lab5/file.php">1. Гостевая книга (file.php)</a></li>
+        <li><a href="lab5/upload.php">2. Загрузка файлов (upload.php)</a></li>
+        <li><a href="lab5/upload/index.php">3. Галерея загруженных изображений</a></li>
     </ul>
 </body>
 </html>
