@@ -83,5 +83,10 @@
         <li><a href="lab6/session/page2.php">3. Сессии (Страница 2)</a></li>
         <li><a href="lab6/session/page3.php">4. Сессии (Страница 3)</a></li>
     </ul>
+
+    <h2>Лабораторная работа №7 (ООП)</h2>
+    <ul>
+        <li><a href="lab7/users.php">1. Классы User и SuperUser (users.php)</a></li>
+    </ul>
 </body>
 </html>
