@@ -1,78 +1,106 @@
 <?php
 declare(strict_types=1);
-require_once 'inc/lib.inc.php';
-require_once 'inc/data.inc.php';
 
-$hour = (int)date('H');
-if ($hour >= 0 && $hour < 6) $welcome = 'Доброй ночи';
-elseif ($hour >= 6 && $hour < 12) $welcome = 'Доброе утро';
-elseif ($hour >= 12 && $hour < 18) $welcome = 'Добрый день';
-elseif ($hour >= 18 && $hour < 23) $welcome = 'Добрый вечер';
-else $welcome = 'Доброй ночи';
+require_once __DIR__ . '/inc/lib.inc.php';
+require_once __DIR__ . '/inc/data.inc.php';
 
+/**
+ * Возвращает приветствие в зависимости от текущего часа суток.
+ *
+ * @param int $hour Текущий час (0–23)
+ * @return string Приветствие
+ */
+function getWelcome(int $hour): string
+{
+	if ($hour >= 0 && $hour < 6) {
+		return 'Доброй ночи';
+	}
+	if ($hour >= 6 && $hour < 12) {
+		return 'Доброе утро';
+	}
+	if ($hour >= 12 && $hour < 18) {
+		return 'Добрый день';
+	}
+	if ($hour >= 18 && $hour < 23) {
+		return 'Добрый вечер';
+	}
+	return 'Доброй ночи';
+}
+
+$now = time();
+$hour = (int)getdate($now)['hours'];
+$welcome = getWelcome($hour);
+
+// Инициализация заголовков страницы
 $title = 'Сайт нашей школы';
 $header = "$welcome, Гость!";
 $id = strtolower(strip_tags(trim($_GET['id'] ?? '')));
-
-switch($id){ 
-    case 'about':
-        $title = 'О сайте';
-        $header = 'О нашем сайте';
-        break;
-    case 'contact':
-        $title = 'Контакты';
-        $header = 'Обратная связь';
-        break;
-    case 'table':
-        $title = 'Таблица умножения';
-        $header = 'Таблица умножения';
-        break;
-    case 'calc':
-        $title = 'Он-лайн калькулятор';
-        $header = 'Калькулятор';
-        break; 
+switch ($id) {
+	case 'about':
+		$title = 'О сайте';
+		$header = 'О нашем сайте';
+		break;
+	case 'contact':
+		$title = 'Контакты';
+		$header = 'Обратная связь';
+		break;
+	case 'table':
+		$title = 'Таблица умножения';
+		$header = 'Таблица умножения';
+		break;
+	case 'calc':
+		$title = 'Он-лайн калькулятор';
+		$header = 'Калькулятор';
+		break;
 }
 ?>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <title><?= $title ?></title>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title><?=$title?></title>
+	<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <!-- Верхняя часть страницы -->
-        <?php include 'inc/top.inc.php'; ?>
-    </header>
-    <section>
-        <h1><?= $header ?></h1>
-        
-        <!-- Область основного контента -->
-        <?php
-        switch($id){
-            case 'about': 
-                include 'about.php';
-                break;
-            case 'contact':
-                include 'contact.php';
-                break;
-            case 'table':
-                include 'table.php';
-                break;
-            case 'calc':
-                include 'calc.php';
-                break;
-            default:
-                include 'inc/index.inc.php'; 
-        }
-        ?>
-    </section>
-    <nav>
-        <!-- Навигация -->
-        <?php include 'inc/menu.inc.php'; ?>
-    </nav>
-    <footer>
-        <!-- Нижняя часть страницы -->
-        <?php include 'inc/bottom.inc.php'; ?>
-    </footer>
+	<header>
+		<!-- Верхняя часть страницы -->
+		<?php require_once __DIR__ . '/inc/top.inc.php'; ?>
+	</header>
+
+	<section>
+		<!-- Заголовок -->
+		<h1><?=$header?></h1>
+		<!-- Область основного контента -->
+		<?php
+		switch ($id) {
+			case 'about':
+				include __DIR__ . '/about.php';
+				break;
+			case 'contact':
+				include __DIR__ . '/contact.php';
+				break;
+			case 'table':
+				include __DIR__ . '/table.php';
+				break;
+			case 'calc':
+				include __DIR__ . '/calc.php';
+				break;
+			default:
+				include __DIR__ . '/inc/index.inc.php';
+		}
+		?>
+	</section>
+
+	<nav>
+		<!-- Навигация -->
+		<?php require_once __DIR__ . '/inc/menu.inc.php'; ?>
+	</nav>
+
+	<footer>
+		<!-- Нижняя часть страницы -->
+		<?php require_once __DIR__ . '/inc/bottom.inc.php'; ?>
+	</footer>
 </body>
 </html>
