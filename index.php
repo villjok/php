@@ -27,8 +27,8 @@
         }
 
         .container {
-            max-width: 900px;
-            margin: 0 5% 0 30%; 
+            max-width: 800px;
+            margin: 0 2% 0 45%; 
             background: rgba(20, 35, 55, 0.6);
             backdrop-filter: blur(8px);
             border-radius: 28px;
@@ -98,6 +98,7 @@
         @media (max-width: 992px) {
             .container {
                 margin: 0 auto;
+                max-width: 100%;
                 padding: 25px 20px;
             }
             body {
