@@ -49,7 +49,7 @@
         <li><a href="lab2/while.php">2. Цикл while (вывод слова)</a></li>
         <li><a href="lab2/table.php">3. Таблица умножения (table.php)</a></li>
         <li><a href="lab2/menu.php">4. Меню через foreach (menu.php)</a></li>
-        <li><a href="lab2/swap.php">5. Функции swap и map (functions.php)</a></li>
+        <li><a href="lab2/swap.php">5. Функции swap и map (swap.php)</a></li>
         <li><a href="lab2/gettable.php">6. Функция getTable (gettable.php)</a></li>
         <li><a href="lab2/getmenu.php">7. Функция getMenu (getmenu.php)</a></li>
     </ul>
@@ -79,9 +79,9 @@
     <h2>Лабораторная работа №6 (Cookie и Сессии)</h2>
     <ul>
         <li><a href="lab6/cookie.php">1. Счетчик посещений на Cookie (cookie.php)</a></li>
-        <li><a href="lab6/session/page1.php">2. Сессии (Страница 1)</a></li>
-        <li><a href="lab6/session/page2.php">3. Сессии (Страница 2)</a></li>
-        <li><a href="lab6/session/page3.php">4. Сессии (Страница 3)</a></li>
+        <li><a href="lab6/session/page1.php">2. Сессии (1)</a></li>
+        <li><a href="lab6/session/page2.php">3. Сессии (2)</a></li>
+        <li><a href="lab6/session/page3.php">4. Сессии (3)</a></li>
     </ul>
 
     <h2>Лабораторная работа №7 (ООП)</h2>
