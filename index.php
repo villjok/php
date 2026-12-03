@@ -88,5 +88,10 @@
     <ul>
         <li><a href="lab7/users.php">1. Классы User и SuperUser (users.php)</a></li>
     </ul>
+
+    <h2>Лабораторная работа №8 (Базы данных MySQL)</h2>
+    <ul>
+        <li><a href="lab8/gbook.php">1. Гостевая книга (gbook.php)</a></li>
+    </ul>
 </body>
 </html>
