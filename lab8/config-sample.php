@@ -1,10 +1,8 @@
 <?php
 declare(strict_types=1);
 
-return [
-    'host'     => 'localhost',
-    'dbname'   => 'lemurr_login_db',
-    'username' => 'lemurr_login_db',
-    'password' => 'SXU-rC7-zYG-byy',
-    'charset'  => 'utf8mb4',
-];
+define('DB_HOST', 'localhost');
+define('DB_USER', 'your_db_user');
+define('DB_PASSWORD', 'your_db_password');
+define('DB_NAME', 'your_db_name');
+define('DB_CHARSET', 'utf8mb4');
