@@ -85,7 +85,7 @@ switch ($id) {
 				include __DIR__ . '/table.php';
 				break;
 			case 'calc':
-				include __DIR__ . '/calc.php';
+				include __DIR__ . '/calculator.php';
 				break;
 			default:
 				include __DIR__ . '/inc/index.inc.php';
