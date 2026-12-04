@@ -24,8 +24,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $email = cleanInput($link, $_POST['email'] ?? '');
     $msg   = cleanInput($link, $_POST['msg'] ?? '');
 
-    $query = "INSERT INTO msgs (name, email, msg) VALUES ('$name', '$email', '$msg')";
-    mysqli_query($link, $query);
+    if ($name !== '' && $email !== '' && $msg !== '') {
+        $query = "INSERT INTO msgs (name, email, msg) VALUES ('$name', '$email', '$msg')";
+        mysqli_query($link, $query);
+    }
 
     header('Location: ' . $_SERVER['PHP_SELF']);
     exit;
@@ -58,11 +60,11 @@ if (isset($_GET['del'])) {
 
 <form action="<?php echo $_SERVER['PHP_SELF']; ?>" method="post">
     Ваше имя:<br>
-    <input type="text" name="name"><br>
+    <input type="text" name="name" required><br>
     Ваш E-mail:<br>
-    <input type="email" name="email"><br>
+    <input type="email" name="email" required><br>
     Сообщение:<br>
-    <textarea name="msg" cols="50" rows="5"></textarea><br>
+    <textarea name="msg" cols="50" rows="5" required></textarea><br>
     <br>
     <input type="submit" value="Добавить!">
 </form>
