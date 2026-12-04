@@ -11,13 +11,6 @@ if (!$link) {
 
 mysqli_set_charset($link, DB_CHARSET);
 
-/**
- * Очищает данные формы.
- *
- * @param mysqli $link Соединение с БД.
- * @param string $data Входные данные.
- * @return string Очищенные данные.
- */
 function cleanInput(mysqli $link, string $data): string
 {
     $data = trim($data);
